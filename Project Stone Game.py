@@ -1,8 +1,6 @@
 # Project Name: Stone Game
 # Description: Two players (Human vs CPU) take turns removing stones from a pile.
 #              Player who removes the last stone wins.
-# Author: Learner Nitish Kumar KC
-# Date: January 13, 2026
 import random  # Importing the random module to allow CPU to pick random numbers
 
 # Step 1: Initialize game variables
@@ -69,3 +67,4 @@ while stones > 0:
 
 # Step 5: Game over message
 print("\nGame Over. Thank you for playing the Stone Game!")
+
